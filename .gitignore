@@ -1,1 +1,21 @@
-node_modules
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+build/
+
+# env files (jangan commit rahasia)
+.env
+.env*.local
+.env.local
+!.env.example
+
+# logs & misc
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+*.pem
+next-env.d.ts
